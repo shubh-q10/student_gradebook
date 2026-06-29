@@ -14,6 +14,7 @@ db = SQLAlchemy(app)
 
 
 
+
 # Creating table model
 
 class Student(db.Model):
